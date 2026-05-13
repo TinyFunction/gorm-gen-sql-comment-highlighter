@@ -1,0 +1,17 @@
+<idea-plugin>
+  <id>club.tinyfun.gormgen.sql.comment.highlighter</id>
+  <name>GORM Gen SQL Comment Highlighter</name>
+  <vendor>TinyFunction</vendor>
+
+  <depends>com.intellij.modules.platform</depends>
+  <depends>org.jetbrains.plugins.go</depends>
+  <depends>com.intellij.database</depends>
+
+  <description><![CDATA[
+    Highlights gorm-gen SQL written in Go line comments by injecting the IDE SQL language into mapper SQL comment blocks.
+  ]]></description>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <multiHostInjector implementation="club.tinyfun.gormgen.sql.GormGenSqlCommentInjector"/>
+  </extensions>
+</idea-plugin>
